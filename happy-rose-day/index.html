@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="startMusicOnLoad()">
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">Happy Rose Day💕</h1>
+            <div class="subtitle">A celebration of love and beauty</div>
+            <button class="music-toggle-btn" id="musicToggle" onclick="toggleMusic()" title="Toggle Music">
+                <span id="musicIcon">🎵</span>
+            </button>
+        </header>
+
+        <main class="main-content">
+            <div class="message-container">
+                <div class="typewriter-message" id="romanticMessage"></div>
+            </div>
+
+            <div class="roses-container">
+                <div class="floating-rose" style="left: 10%; animation-delay: 0s;">🌹</div>
+                <div class="floating-rose" style="left: 20%; animation-delay: 1s;">🌹</div>
+                <div class="floating-rose" style="left: 30%; animation-delay: 2s;">🌹</div>
+                <div class="floating-rose" style="left: 40%; animation-delay: 3s;">🌹</div>
+                <div class="floating-rose" style="left: 50%; animation-delay: 4s;">🌹</div>
+                <div class="floating-rose" style="left: 60%; animation-delay: 5s;">🌹</div>
+                <div class="floating-rose" style="left: 70%; animation-delay: 6s;">🌹</div>
+                <div class="floating-rose" style="left: 80%; animation-delay: 7s;">🌹</div>
+                <div class="floating-rose" style="left: 90%; animation-delay: 8s;">🌹</div>
+            </div>
+            
+            <div class="valentine-proposal" id="valentineProposal">
+                <h2 class="proposal-question">Will you be my Valentine? 💕</h2>
+                <div class="proposal-buttons">
+                    <button class="proposal-btn yes-btn" id="yesBtn" onclick="handleYes()">
+                        Yes 💖
+                    </button>
+                    <button class="proposal-btn no-btn" id="noBtn" onmouseover="shyButton()" onclick="shyButton()">
+                        No 😊
+                    </button>
+                </div>
+            </div>
+
+            <div class="buttons-grid">
+                <button class="rose-btn love-btn" onclick="showLoveMessage()">
+                    <span class="btn-icon">💕</span>
+                    <span class="btn-text">Send Love</span>
+                </button>
+                
+                <button class="rose-btn dance-btn" onclick="makeRosesDance()">
+                    <span class="btn-icon">💃</span>
+                    <span class="btn-text">Dance Roses</span>
+                </button>
+                
+                <button class="rose-btn rain-btn" onclick="startRoseRain()">
+                    <span class="btn-icon">🌧️</span>
+                    <span class="btn-text">Rose Rain</span>
+                </button>
+                
+                <button class="rose-btn heart-btn" onclick="explodeHearts()">
+                    <span class="btn-icon">💖</span>
+                    <span class="btn-text">Heart Burst</span>
+                </button>
+                
+                <button class="rose-btn color-btn" onclick="changeColors()">
+                    <span class="btn-icon">🎨</span>
+                    <span class="btn-text">Magic Colors</span>
+                </button>
+                
+                <button class="rose-btn music-btn" onclick="playRomance()">
+                    <span class="btn-icon">🎵</span>
+                    <span class="btn-text">Romantic Vibes</span>
+                </button>
+                
+                <button class="rose-btn message-btn" onclick="showPersonalMessage()">
+                    <span class="btn-icon">💌</span>
+                    <span class="btn-text">Love Letter</span>
+                </button>
+                
+                <button class="rose-btn sparkle-btn" onclick="addSparkles()">
+                    <span class="btn-icon">✨</span>
+                    <span class="btn-text">Sparkle Magic</span>
+                </button>
+                
+                <button class="rose-btn garden-btn" onclick="createGarden()">
+                    <span class="btn-icon">🌺</span>
+                    <span class="btn-text">Rose Garden</span>
+                </button>
+            </div>
+
+            <div class="special-message" id="specialMessage"></div>
+        </main>
+
+        <footer class="footer">
+            <p>Made with love for Rose Day 💕</p>
+        </footer>
+    </div>
+
+    <div class="particle-container" id="particleContainer"></div>
+    
+    <div class="music-prompt" id="musicPrompt">
+        <div class="prompt-content">
+            <div class="prompt-icon">🎵</div>
+            <h2 class="prompt-title">Click to Play Romantic Music!</h2>
+            <p class="prompt-subtitle">Let the melody of love fill your heart 💕</p>
+            <button class="prompt-play-btn" onclick="playMusicFromPrompt()">
+                Play Music 🎶
+            </button>
+        </div>
+    </div>
+    
+    <audio id="backgroundMusic" loop>
+        <source src="assets/bg.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
